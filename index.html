@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="zh">
+
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <title>TukTuk Ragdoll Cattery - 图图家的小猫猫</title>
+
+  <!-- Bootstrap core CSS -->
+  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Additional CSS Files -->
+  <link rel="stylesheet" href="assets/css/fontawesome.css">
+  <link rel="stylesheet" href="assets/css/templatemo-woox-travel.css">
+  <link rel="stylesheet" href="assets/css/owl.css">
+  <link rel="stylesheet" href="assets/css/animate.css">
+  <link rel="stylesheet" href="https://unpkg.com/swiper@7/swiper-bundle.min.css" />
+
+  <style>
+    /* Language Toggle Visibility */
+    body.lang-zh .lang-en {
+      display: none !important;
+    }
+
+    body.lang-en .lang-zh {
+      display: none !important;
+    }
+
+    /* Language Switcher Styling */
+    .language-switch {
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .language-switch .sep {
+      margin: 0 5px;
+      opacity: 0.5;
+    }
+
+    .language-switch .active-lang {
+      color: #FF99AC;
+      /* Theme color */
+    }
+  </style>
+
+</head>
+
+<body class="lang-zh"><!-- Default to Chinese -->
+
+  <!-- ***** Preloader Start ***** -->
+  <div id="js-preloader" class="js-preloader">
+    <div class="preloader-inner">
+      <span class="dot"></span>
+      <div class="dots">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div>
+  <!-- ***** Preloader End ***** -->
+
+  <!-- ***** Header Area Start ***** -->
+  <header class="header-area header-sticky">
+    <div class="container">
+      <div class="row">
+        <div class="col-12">
+          <nav class="main-nav">
+            <!-- ***** Logo Start ***** -->
+            <a href="index.html" class="logo">
+              <img src="assets/images/TukTuk-logo.png" alt="TukTuk Cattery">
+            </a>
+            <!-- ***** Logo End ***** -->
+            <!-- ***** Menu Start ***** -->
+            <ul class="nav">
+              <li><a href="index.html" class="active"><span class="lang-en">Home</span><span
+                    class="lang-zh">首页</span></a></li>
+              <li><a href="about.html"><span class="lang-en">About Us</span><span class="lang-zh">关于我们</span></a></li>
+              <li><a href="deals.html"><span class="lang-en">Available Kittens</span><span
+                    class="lang-zh">待售幼猫</span></a></li>
+              <li><a href="reservation.html"><span class="lang-en">Adoption</span><span class="lang-zh">领养流程</span></a>
+              </li>
+              <!-- Language Switcher -->
+              <li>
+                <a class="language-switch" onclick="toggleLanguage()">
+                  <span class="lang-label" id="lang-toggle-text">EN <span class="sep">|</span> <span
+                      class="active-lang">中文</span></span>
+                </a>
+              </li>
+            </ul>
+            <a class='menu-trigger'>
+              <span>Menu</span>
+            </a>
+            <!-- ***** Menu End ***** -->
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- ***** Header Area End ***** -->
+
+  <div class="visit-country">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-5">
+          <div class="section-heading">
+            <h2 class="lang-zh">TukTuk 图图家的小猫猫 · 布偶猫猫舍</h2>
+            <h2 class="lang-en">TukTuk Ragdoll Cattery</h2>
+
+            <p class="lang-zh">坐落于浙江省绍兴市，是一家坚持家庭式、轻量级、小规模运作的精品布偶猫猫舍。
+              这里不是流水线繁育，也不追求数量与噱头。我们相信，真正好的布偶猫，应该在家庭环境中长大——有陪伴、有互动、有情绪、有安全感。每一只小猫都被当作家人对待，从出生开始就接受细致照料与社会化培养。
+              猫舍拥有 CFA（Cat Fanciers’ Association）认证，所有布偶猫均为金牌血统，配有完整、可查验的血统证书。血统不仅是标签，更是对健康、性格与品相的长期负责。
+              我们走的是一条亲民但不将就、精品但不高冷的路线。
+              坚持小规模繁育，是为了对每一只小猫负责；
+              坚持情怀，是因为繁育不是生意，而是一种长期投入的热爱。
+              如果你寻找的不是“最便宜的一只猫”，
+              而是一只被认真对待、值得陪伴十几年的家人，
+              那么，欢迎认识 TukTuk 图图家的小猫猫。</p>
+
+            <p class="lang-en">Located in Shaoxing, Zhejiang Province, we are a boutique Ragdoll cattery dedicated to
+              home-based, small-scale, and high-quality breeding.
+              We are not a breeding factory, nor do we chase quantity or gimmicks. We believe that truly great Ragdolls
+              should grow up in a home environment—with companionship, interaction, emotions, and a sense of security.
+              Every kitten is treated as family, receiving meticulous care and socialization from birth.
+              Our cattery is CFA (Cat Fanciers’ Association) registered. All our Ragdolls possess Grand Champion
+              bloodlines and come with complete, verifiable pedigrees. Bloodline is not just a label, but a long-term
+              commitment to health, temperament, and appearance.
+              We pursue a path that is accessible but uncompromising, premium but not aloof.
+              We stick to small-scale breeding to be responsible for every kitten;
+              We stick to our passion because breeding is not a business, but a long-term labor of love.
+              If you are not looking for "the cheapest cat,"
+              but a family member who has been treated seriously and is worth spending over a decade with,
+              then welcome to TukTuk Ragdoll Cattery.</p>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-lg-8">
+          <div class="items">
+            <div class="row" id="cat-items-container">
+              <!-- Existing Cats -->
+              <div class="col-lg-12 cat-item-col">
+                <div class="item">
+                  <div class="row">
+                    <div class="col-lg-4 col-sm-5">
+                      <div class="image">
+                        <img src="assets/images/cat 1.jpg" alt="Ragdoll Kitten">
+                      </div>
+                    </div>
+                    <div class="col-lg-8 col-sm-7">
+                      <div class="right-content">
+                        <h4>SNOWY <span class="lang-en">(Available)</span><span class="lang-zh">(待售)</span></h4>
+                        <span><span class="lang-en">Blue Bicolor</span><span class="lang-zh">蓝双色</span></span>
+                        <div class="main-button">
+                          <a href="deals.html"><span class="lang-en">View Details</span><span
+                              class="lang-zh">查看详情</span></a>
+                        </div>
+                        <p class="lang-en">A sweet and playful blue bicolor male, ready to find his forever home. He
+                          loves cuddles and has a perfect personality for a family.</p>
+                        <p class="lang-zh">一只甜美活泼的蓝双色公猫，准备好寻找他永远的家。他喜欢拥抱，性格完美，非常适合家庭饲养。</p>
+                        <ul class="info">
+                          <li><i class="fa fa-paw"></i> <span class="lang-en">3 Months</span><span
+                              class="lang-zh">3个月</span></li>
+                          <li><i class="fa fa-venus-mars"></i> <span class="lang-en">Male</span><span
+                              class="lang-zh">公</span></li>
+                          <li><i class="fa fa-heart"></i> <span class="lang-en">Pet Quality</span><span
+                              class="lang-zh">宠物级</span></li>
+                        </ul>
+                        <div class="text-button">
+                          <a href="reservation.html"><span class="lang-en">Inquire Now</span><span
+                              class="lang-zh">立即咨询</span> <i class="fa fa-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-12 cat-item-col">
+                <div class="item">
+                  <div class="row">
+                    <div class="col-lg-4 col-sm-5">
+                      <div class="image">
+                        <img src="assets/images/cat 2.png" alt="Ragdoll Kitten">
+                      </div>
+                    </div>
+                    <div class="col-lg-8 col-sm-7">
+                      <div class="right-content">
+                        <h4>LUNA <span class="lang-en">(Reserved)</span><span class="lang-zh">(已预订)</span></h4>
+                        <span><span class="lang-en">Seal Mitted</span><span class="lang-zh">海豹手套色</span></span>
+                        <div class="main-button">
+                          <a href="deals.html"><span class="lang-en">View Details</span><span
+                              class="lang-zh">查看详情</span></a>
+                        </div>
+                        <p class="lang-en">Beautiful seal mitted female with deep blue eyes. She has a calm temperament
+                          and loves to be held like a baby.</p>
+                        <p class="lang-zh">美丽的海豹手套色母猫，拥有深蓝色的眼睛。性格沉稳，喜欢像婴儿一样被抱着。</p>
+                        <ul class="info">
+                          <li><i class="fa fa-paw"></i> <span class="lang-en">4 Months</span><span
+                              class="lang-zh">4个月</span></li>
+                          <li><i class="fa fa-venus-mars"></i> <span class="lang-en">Female</span><span
+                              class="lang-zh">母</span></li>
+                          <li><i class="fa fa-heart"></i> <span class="lang-en">Show Quality</span><span
+                              class="lang-zh">赛级</span></li>
+                        </ul>
+                        <div class="text-button">
+                          <a href="reservation.html"><span class="lang-en">Join Waitlist</span><span
+                              class="lang-zh">加入排队</span> <i class="fa fa-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-12 cat-item-col">
+                <div class="item">
+                  <div class="row">
+                    <div class="col-lg-4 col-sm-5">
+                      <div class="image">
+                        <img src="assets/images/cat 3.jpg" alt="Ragdoll Queen">
+                      </div>
+                    </div>
+                    <div class="col-lg-8 col-sm-7">
+                      <div class="right-content">
+                        <h4>BELLA <span class="lang-en">(Queen)</span><span class="lang-zh">(种母)</span></h4>
+                        <span><span class="lang-en">Blue Lynx</span><span class="lang-zh">蓝山猫纹</span></span>
+                        <div class="main-button">
+                          <a href="about.html"><span class="lang-en">Meet Our Kings & Queens</span><span
+                              class="lang-zh">查看种猫介绍</span></a>
+                        </div>
+                        <p class="lang-en">Our beautiful queen Bella, producing some of the most stunning kittens with
+                          amazing personalities. CFA Registered.</p>
+                        <p class="lang-zh">我们美丽的种母Bella，繁育出性格极佳、外表惊艳的小猫。CFA注册认证。</p>
+                        <ul class="info">
+                          <li><i class="fa fa-paw"></i> <span class="lang-en">2 Years</span><span
+                              class="lang-zh">2岁</span></li>
+                          <li><i class="fa fa-venus-mars"></i> <span class="lang-en">Female</span><span
+                              class="lang-zh">母</span></li>
+                          <li><i class="fa fa-trophy"></i> <span class="lang-en">Champion Line</span><span
+                              class="lang-zh">冠军血统</span></li>
+                        </ul>
+                        <div class="text-button">
+                          <a href="about.html"><span class="lang-en">Learn More</span><span class="lang-zh">了解更多</span>
+                            <i class="fa fa-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- New Cats (Generated) -->
+              <!-- Cat 4 -->
+              <div class="col-lg-12 cat-item-col">
+                <div class="item">
+                  <div class="row">
+                    <div class="col-lg-4 col-sm-5">
+                      <div class="image">
+                        <img src="assets/images/cat_4.jpg" alt="Ragdoll Kitten">
+                      </div>
+                    </div>
+                    <div class="col-lg-8 col-sm-7">
+                      <div class="right-content">
+                        <h4>Kitten 4 <span class="lang-en">(Available)</span><span class="lang-zh">(待售)</span></h4>
+                        <span><span class="lang-en">Ragdoll</span><span class="lang-zh">布偶猫</span></span>
+                        <div class="main-button">
+                          <a href="deals.html"><span class="lang-en">View Details</span><span
+                              class="lang-zh">查看详情</span></a>
+                        </div>
+                        <p class="lang-en">A lovely kitten looking for a new home. Contact us for more details.</p>
+                        <p class="lang-zh">一只可爱的小猫正在寻找新家。请联系我们了解更多详情。</p>
+                        <ul class="info">
+                          <li><i class="fa fa-paw"></i> <span class="lang-en">3 Months</span><span
+                              class="lang-zh">3个月</span></li>
+                          <li><i class="fa fa-venus-mars"></i> <span class="lang-en">Male</span><span
+                              class="lang-zh">公</span></li>
+                          <li><i class="fa fa-heart"></i> <span class="lang-en">Pet Quality</span><span
+                              class="lang-zh">宠物级</span></li>
+                        </ul>
+                        <div class="text-button">
+                          <a href="reservation.html"><span class="lang-en">Inquire Now</span><span
+                              class="lang-zh">立即咨询</span> <i class="fa fa-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Cat 5 -->
+              <div class="col-lg-12 cat-item-col">
+                <div class="item">
+                  <div class="row">
+                    <div class="col-lg-4 col-sm-5">
+                      <div class="image">
+                        <img src="assets/images/cat_5.jpg" alt="Ragdoll Kitten">
+                      </div>
+                    </div>
+                    <div class="col-lg-8 col-sm-7">
+                      <div class="right-content">
+                        <h4>Kitten 5 <span class="lang-en">(Available)</span><span class="lang-zh">(待售)</span></h4>
+                        <span><span class="lang-en">Ragdoll</span><span class="lang-zh">布偶猫</span></span>
+                        <div class="main-button">
+                          <a href="deals.html"><span class="lang-en">View Details</span><span
+                              class="lang-zh">查看详情</span></a>
+                        </div>
+                        <p class="lang-en">A lovely kitten looking for a new home. Contact us for more details.</p>
+                        <p class="lang-zh">一只可爱的小猫正在寻找新家。请联系我们了解更多详情。</p>
+                        <ul class="info">
+                          <li><i class="fa fa-paw"></i> <span class="lang-en">3 Months</span><span
+                              class="lang-zh">3个月</span></li>
+                          <li><i class="fa fa-venus-mars"></i> <span class="lang-en">Female</span><span
+                              class="lang-zh">母</span></li>
+                          <li><i class="fa fa-heart"></i> <span class="lang-en">Pet Quality</span><span
+                              class="lang-zh">宠物级</span></li>
+                        </ul>
+                        <div class="text-button">
+                          <a href="reservation.html"><span class="lang-en">Inquire Now</span><span
+                              class="lang-zh">立即咨询</span> <i class="fa fa-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Cat 6 -->
+              <div class="col-lg-12 cat-item-col">
+                <div class="item">
+                  <div class="row">
+                    <div class="col-lg-4 col-sm-5">
+                      <div class="image">
+                        <img src="assets/images/cat_6.jpg" alt="Ragdoll Kitten">
+                      </div>
+                    </div>
+                    <div class="col-lg-8 col-sm-7">
+                      <div class="right-content">
+                        <h4>Kitten 6 <span class="lang-en">(Available)</span><span class="lang-zh">(待售)</span></h4>
+                        <span><span class="lang-en">Ragdoll</span><span class="lang-zh">布偶猫</span></span>
+                        <div class="main-button">
+                          <a href="deals.html"><span class="lang-en">View Details</span><span
+                              class="lang-zh">查看详情</span></a>
+                        </div>
+                        <p class="lang-en">A lovely kitten looking for a new home. Contact us for more details.</p>
+                        <p class="lang-zh">一只可爱的小猫正在寻找新家。请联系我们了解更多详情。</p>
+                        <ul class="info">
+                          <li><i class="fa fa-paw"></i> <span class="lang-en">3 Months</span><span
+                              class="lang-zh">3个月</span></li>
+                          <li><i class="fa fa-venus-mars"></i> <span class="lang-en">Male</span><span
+                              class="lang-zh">公</span></li>
+                          <li><i class="fa fa-heart"></i> <span class="lang-en">Pet Quality</span><span
+                              class="lang-zh">宠物级</span></li>
+                        </ul>
+                        <div class="text-button">
+                          <a href="reservation.html"><span class="lang-en">Inquire Now</span><span
+                              class="lang-zh">立即咨询</span> <i class="fa fa-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Cat 7 -->
+              <div class="col-lg-12 cat-item-col">
+                <div class="item">
+                  <div class="row">
+                    <div class="col-lg-4 col-sm-5">
+                      <div class="image">
+                        <img src="assets/images/cat_7.jpg" alt="Ragdoll Kitten">
+                      </div>
+                    </div>
+                    <div class="col-lg-8 col-sm-7">
+                      <div class="right-content">
+                        <h4>Kitten 7 <span class="lang-en">(Available)</span><span class="lang-zh">(待售)</span></h4>
+                        <span><span class="lang-en">Ragdoll</span><span class="lang-zh">布偶猫</span></span>
+                        <div class="main-button">
+                          <a href="deals.html"><span class="lang-en">View Details</span><span
+                              class="lang-zh">查看详情</span></a>
+                        </div>
+                        <p class="lang-en">A lovely kitten looking for a new home. Contact us for more details.</p>
+                        <p class="lang-zh">一只可爱的小猫正在寻找新家。请联系我们了解更多详情。</p>
+                        <ul class="info">
+                          <li><i class="fa fa-paw"></i> <span class="lang-en">3 Months</span><span
+                              class="lang-zh">3个月</span></li>
+                          <li><i class="fa fa-venus-mars"></i> <span class="lang-en">Female</span><span
+                              class="lang-zh">母</span></li>
+                          <li><i class="fa fa-heart"></i> <span class="lang-en">Pet Quality</span><span
+                              class="lang-zh">宠物级</span></li>
+                        </ul>
+                        <div class="text-button">
+                          <a href="reservation.html"><span class="lang-en">Inquire Now</span><span
+                              class="lang-zh">立即咨询</span> <i class="fa fa-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Cat 8 -->
+              <div class="col-lg-12 cat-item-col">
+                <div class="item">
+                  <div class="row">
+                    <div class="col-lg-4 col-sm-5">
+                      <div class="image">
+                        <img src="assets/images/cat_8.jpg" alt="Ragdoll Kitten">
+                      </div>
+                    </div>
+                    <div class="col-lg-8 col-sm-7">
+                      <div class="right-content">
+                        <h4>Kitten 8 <span class="lang-en">(Available)</span><span class="lang-zh">(待售)</span></h4>
+                        <span><span class="lang-en">Ragdoll</span><span class="lang-zh">布偶猫</span></span>
+                        <div class="main-button">
+                          <a href="deals.html"><span class="lang-en">View Details</span><span
+                              class="lang-zh">查看详情</span></a>
+                        </div>
+                        <p class="lang-en">A lovely kitten looking for a new home. Contact us for more details.</p>
+                        <p class="lang-zh">一只可爱的小猫正在寻找新家。请联系我们了解更多详情。</p>
+                        <ul class="info">
+                          <li><i class="fa fa-paw"></i> <span class="lang-en">3 Months</span><span
+                              class="lang-zh">3个月</span></li>
+                          <li><i class="fa fa-venus-mars"></i> <span class="lang-en">Male</span><span
+                              class="lang-zh">公</span></li>
+                          <li><i class="fa fa-heart"></i> <span class="lang-en">Pet Quality</span><span
+                              class="lang-zh">宠物级</span></li>
+                        </ul>
+                        <div class="text-button">
+                          <a href="reservation.html"><span class="lang-en">Inquire Now</span><span
+                              class="lang-zh">立即咨询</span> <i class="fa fa-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Cat 9 -->
+              <div class="col-lg-12 cat-item-col">
+                <div class="item">
+                  <div class="row">
+                    <div class="col-lg-4 col-sm-5">
+                      <div class="image">
+                        <img src="assets/images/cat_9.jpg" alt="Ragdoll Kitten">
+                      </div>
+                    </div>
+                    <div class="col-lg-8 col-sm-7">
+                      <div class="right-content">
+                        <h4>Kitten 9 <span class="lang-en">(Available)</span><span class="lang-zh">(待售)</span></h4>
+                        <span><span class="lang-en">Ragdoll</span><span class="lang-zh">布偶猫</span></span>
+                        <div class="main-button">
+                          <a href="deals.html"><span class="lang-en">View Details</span><span
+                              class="lang-zh">查看详情</span></a>
+                        </div>
+                        <p class="lang-en">A lovely kitten looking for a new home. Contact us for more details.</p>
+                        <p class="lang-zh">一只可爱的小猫正在寻找新家。请联系我们了解更多详情。</p>
+                        <ul class="info">
+                          <li><i class="fa fa-paw"></i> <span class="lang-en">3 Months</span><span
+                              class="lang-zh">3个月</span></li>
+                          <li><i class="fa fa-venus-mars"></i> <span class="lang-en">Female</span><span
+                              class="lang-zh">母</span></li>
+                          <li><i class="fa fa-heart"></i> <span class="lang-en">Pet Quality</span><span
+                              class="lang-zh">宠物级</span></li>
+                        </ul>
+                        <div class="text-button">
+                          <a href="reservation.html"><span class="lang-en">Inquire Now</span><span
+                              class="lang-zh">立即咨询</span> <i class="fa fa-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Cat 10 -->
+              <div class="col-lg-12 cat-item-col">
+                <div class="item">
+                  <div class="row">
+                    <div class="col-lg-4 col-sm-5">
+                      <div class="image">
+                        <img src="assets/images/cat_10.jpg" alt="Ragdoll Kitten">
+                      </div>
+                    </div>
+                    <div class="col-lg-8 col-sm-7">
+                      <div class="right-content">
+                        <h4>Kitten 10 <span class="lang-en">(Available)</span><span class="lang-zh">(待售)</span></h4>
+                        <span><span class="lang-en">Ragdoll</span><span class="lang-zh">布偶猫</span></span>
+                        <div class="main-button">
+                          <a href="deals.html"><span class="lang-en">View Details</span><span
+                              class="lang-zh">查看详情</span></a>
+                        </div>
+                        <p class="lang-en">A lovely kitten looking for a new home. Contact us for more details.</p>
+                        <p class="lang-zh">一只可爱的小猫正在寻找新家。请联系我们了解更多详情。</p>
+                        <ul class="info">
+                          <li><i class="fa fa-paw"></i> <span class="lang-en">3 Months</span><span
+                              class="lang-zh">3个月</span></li>
+                          <li><i class="fa fa-venus-mars"></i> <span class="lang-en">Male</span><span
+                              class="lang-zh">公</span></li>
+                          <li><i class="fa fa-heart"></i> <span class="lang-en">Pet Quality</span><span
+                              class="lang-zh">宠物级</span></li>
+                        </ul>
+                        <div class="text-button">
+                          <a href="reservation.html"><span class="lang-en">Inquire Now</span><span
+                              class="lang-zh">立即咨询</span> <i class="fa fa-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Cat 11 -->
+              <div class="col-lg-12 cat-item-col">
+                <div class="item">
+                  <div class="row">
+                    <div class="col-lg-4 col-sm-5">
+                      <div class="image">
+                        <img src="assets/images/cat_11.jpg" alt="Ragdoll Kitten">
+                      </div>
+                    </div>
+                    <div class="col-lg-8 col-sm-7">
+                      <div class="right-content">
+                        <h4>Kitten 11 <span class="lang-en">(Available)</span><span class="lang-zh">(待售)</span></h4>
+                        <span><span class="lang-en">Ragdoll</span><span class="lang-zh">布偶猫</span></span>
+                        <div class="main-button">
+                          <a href="deals.html"><span class="lang-en">View Details</span><span
+                              class="lang-zh">查看详情</span></a>
+                        </div>
+                        <p class="lang-en">A lovely kitten looking for a new home. Contact us for more details.</p>
+                        <p class="lang-zh">一只可爱的小猫正在寻找新家。请联系我们了解更多详情。</p>
+                        <ul class="info">
+                          <li><i class="fa fa-paw"></i> <span class="lang-en">3 Months</span><span
+                              class="lang-zh">3个月</span></li>
+                          <li><i class="fa fa-venus-mars"></i> <span class="lang-en">Female</span><span
+                              class="lang-zh">母</span></li>
+                          <li><i class="fa fa-heart"></i> <span class="lang-en">Pet Quality</span><span
+                              class="lang-zh">宠物级</span></li>
+                        </ul>
+                        <div class="text-button">
+                          <a href="reservation.html"><span class="lang-en">Inquire Now</span><span
+                              class="lang-zh">立即咨询</span> <i class="fa fa-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Cat 12 -->
+              <div class="col-lg-12 cat-item-col">
+                <div class="item">
+                  <div class="row">
+                    <div class="col-lg-4 col-sm-5">
+                      <div class="image">
+                        <img src="assets/images/cat_12.jpg" alt="Ragdoll Kitten">
+                      </div>
+                    </div>
+                    <div class="col-lg-8 col-sm-7">
+                      <div class="right-content">
+                        <h4>Kitten 12 <span class="lang-en">(Available)</span><span class="lang-zh">(待售)</span></h4>
+                        <span><span class="lang-en">Ragdoll</span><span class="lang-zh">布偶猫</span></span>
+                        <div class="main-button">
+                          <a href="deals.html"><span class="lang-en">View Details</span><span
+                              class="lang-zh">查看详情</span></a>
+                        </div>
+                        <p class="lang-en">A lovely kitten looking for a new home. Contact us for more details.</p>
+                        <p class="lang-zh">一只可爱的小猫正在寻找新家。请联系我们了解更多详情。</p>
+                        <ul class="info">
+                          <li><i class="fa fa-paw"></i> <span class="lang-en">3 Months</span><span
+                              class="lang-zh">3个月</span></li>
+                          <li><i class="fa fa-venus-mars"></i> <span class="lang-en">Male</span><span
+                              class="lang-zh">公</span></li>
+                          <li><i class="fa fa-heart"></i> <span class="lang-en">Pet Quality</span><span
+                              class="lang-zh">宠物级</span></li>
+                        </ul>
+                        <div class="text-button">
+                          <a href="reservation.html"><span class="lang-en">Inquire Now</span><span
+                              class="lang-zh">立即咨询</span> <i class="fa fa-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Cat 13 -->
+              <div class="col-lg-12 cat-item-col">
+                <div class="item">
+                  <div class="row">
+                    <div class="col-lg-4 col-sm-5">
+                      <div class="image">
+                        <img src="assets/images/cat_13.jpg" alt="Ragdoll Kitten">
+                      </div>
+                    </div>
+                    <div class="col-lg-8 col-sm-7">
+                      <div class="right-content">
+                        <h4>Kitten 13 <span class="lang-en">(Available)</span><span class="lang-zh">(待售)</span></h4>
+                        <span><span class="lang-en">Ragdoll</span><span class="lang-zh">布偶猫</span></span>
+                        <div class="main-button">
+                          <a href="deals.html"><span class="lang-en">View Details</span><span
+                              class="lang-zh">查看详情</span></a>
+                        </div>
+                        <p class="lang-en">A lovely kitten looking for a new home. Contact us for more details.</p>
+                        <p class="lang-zh">一只可爱的小猫正在寻找新家。请联系我们了解更多详情。</p>
+                        <ul class="info">
+                          <li><i class="fa fa-paw"></i> <span class="lang-en">3 Months</span><span
+                              class="lang-zh">3个月</span></li>
+                          <li><i class="fa fa-venus-mars"></i> <span class="lang-en">Female</span><span
+                              class="lang-zh">母</span></li>
+                          <li><i class="fa fa-heart"></i> <span class="lang-en">Pet Quality</span><span
+                              class="lang-zh">宠物级</span></li>
+                        </ul>
+                        <div class="text-button">
+                          <a href="reservation.html"><span class="lang-en">Inquire Now</span><span
+                              class="lang-zh">立即咨询</span> <i class="fa fa-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Cat 14 -->
+              <div class="col-lg-12 cat-item-col">
+                <div class="item">
+                  <div class="row">
+                    <div class="col-lg-4 col-sm-5">
+                      <div class="image">
+                        <img src="assets/images/cat_14.jpg" alt="Ragdoll Kitten">
+                      </div>
+                    </div>
+                    <div class="col-lg-8 col-sm-7">
+                      <div class="right-content">
+                        <h4>Kitten 14 <span class="lang-en">(Available)</span><span class="lang-zh">(待售)</span></h4>
+                        <span><span class="lang-en">Ragdoll</span><span class="lang-zh">布偶猫</span></span>
+                        <div class="main-button">
+                          <a href="deals.html"><span class="lang-en">View Details</span><span
+                              class="lang-zh">查看详情</span></a>
+                        </div>
+                        <p class="lang-en">A lovely kitten looking for a new home. Contact us for more details.</p>
+                        <p class="lang-zh">一只可爱的小猫正在寻找新家。请联系我们了解更多详情。</p>
+                        <ul class="info">
+                          <li><i class="fa fa-paw"></i> <span class="lang-en">3 Months</span><span
+                              class="lang-zh">3个月</span></li>
+                          <li><i class="fa fa-venus-mars"></i> <span class="lang-en">Female</span><span
+                              class="lang-zh">母</span></li>
+                          <li><i class="fa fa-heart"></i> <span class="lang-en">Pet Quality</span><span
+                              class="lang-zh">宠物级</span></li>
+                        </ul>
+                        <div class="text-button">
+                          <a href="reservation.html"><span class="lang-en">Inquire Now</span><span
+                              class="lang-zh">立即咨询</span> <i class="fa fa-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Pagination Controls -->
+              <div class="col-lg-12">
+                <ul class="page-numbers" id="pagination-controls">
+                  <!-- JS will populate this -->
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="call-to-action">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8">
+          <h2 class="lang-en">Ready to bring a fluffy friend home?</h2>
+          <h2 class="lang-zh">准备好迎接您的毛孩子了吗？</h2>
+          <h4 class="lang-en">Contact us to reserve your Ragdoll kitten today!</h4>
+          <h4 class="lang-zh">立即联系我们预订您的布偶猫宝宝！</h4>
+        </div>
+        <div class="col-lg-4">
+          <div class="border-button">
+            <a href="reservation.html"><span class="lang-en">Adopt Now</span><span class="lang-zh">立即领养</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <p>
+            <span class="lang-zh">版权所有 © 2026 <a href="#">TukTuk 猫舍</a> 保留所有权利。</span>
+            <span class="lang-en">Copyright © 2026 <a href="#">TukTuk Cattery</a> All rights reserved.</span>
+            <br>
+            <span class="lang-zh">技术支持: BizSmart LLC</span>
+            <span class="lang-en">Powered and Managed by BizSmart LLC</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Scripts -->
+  <!-- Bootstrap core JavaScript -->
+  <script src="vendor/jquery/jquery.min.js"></script>
+  <script src="vendor/bootstrap/js/bootstrap.min.js"></script>
+
+  <script src="assets/js/isotope.min.js"></script>
+  <script src="assets/js/owl-carousel.js"></script>
+  <script src="assets/js/wow.js"></script>
+  <script src="assets/js/tabs.js"></script>
+  <script src="assets/js/popup.js"></script>
+  <script src="assets/js/custom.js"></script>
+
+  <script>
+    function bannerSwitcher() {
+      next = $('.sec-1-input').filter(':checked').next('.sec-1-input');
+      if (next.length) next.prop('checked', true);
+      else $('.sec-1-input').first().prop('checked', true);
+    }
+
+    var bannerTimer = setInterval(bannerSwitcher, 5000);
+
+    $('nav .controls label').click(function () {
+      clearInterval(bannerTimer);
+      bannerTimer = setInterval(bannerSwitcher, 5000)
+    });
+
+    // Language Toggle Logic
+    const langToggleText = document.getElementById('lang-toggle-text');
+    const body = document.body;
+
+    function updateLanguageUI(lang) {
+      if (lang === 'zh') {
+        body.classList.remove('lang-en');
+        body.classList.add('lang-zh');
+        // Display: EN | *中文*
+        langToggleText.innerHTML = 'EN <span class="sep">|</span> <span class="active-lang">中文</span>';
+      } else {
+        body.classList.remove('lang-zh');
+        body.classList.add('lang-en');
+        // Display: *EN* | 中文
+        langToggleText.innerHTML = '<span class="active-lang">EN</span> <span class="sep">|</span> 中文';
+      }
+      localStorage.setItem('tuktuk_lang', lang);
+    }
+
+    function toggleLanguage() {
+      const currentLang = body.classList.contains('lang-zh') ? 'zh' : 'en';
+      const newLang = currentLang === 'zh' ? 'en' : 'zh';
+      updateLanguageUI(newLang);
+    }
+
+    // Initialize
+    const savedLang = localStorage.getItem('tuktuk_lang') || 'zh'; // Default to Chinese
+    updateLanguageUI(savedLang);
+
+    // --- Pagination Logic ---
+    const itemsPerPage = 3;
+    const catItems = document.querySelectorAll('.cat-item-col');
+    const totalItems = catItems.length;
+    const totalPages = Math.ceil(totalItems / itemsPerPage);
+    const paginationContainer = document.getElementById('pagination-controls');
+    let currentPage = 1;
+
+    function showPage(page) {
+      if (page < 1) page = 1;
+      if (page > totalPages) page = totalPages;
+      currentPage = page;
+
+      // Show/Hide items
+      catItems.forEach((item, index) => {
+        if (index >= (page - 1) * itemsPerPage && index < page * itemsPerPage) {
+          item.style.display = 'block';
+          // Fix last-item styling dynamically
+          const innerItem = item.querySelector('.item');
+          if (innerItem) innerItem.classList.remove('last-item');
+        } else {
+          item.style.display = 'none';
+        }
+      });
+
+      // Update styling for the last visible item on this page
+      const visibleItems = Array.from(catItems).filter(item => item.style.display === 'block');
+      if (visibleItems.length > 0) {
+        const lastVisible = visibleItems[visibleItems.length - 1];
+        const inner = lastVisible.querySelector('.item');
+        if (inner) inner.classList.add('last-item');
+      }
+
+      renderPaginationControls();
+    }
+
+    function renderPaginationControls() {
+      paginationContainer.innerHTML = '';
+
+      // Prev Button
+      const prevLi = document.createElement('li');
+      prevLi.innerHTML = `<a href="javascript:void(0)" onclick="showPage(${currentPage - 1})"><i class="fa fa-arrow-left"></i></a>`;
+      if (currentPage === 1) prevLi.style.pointerEvents = 'none'; // Optional: disable if first page
+      paginationContainer.appendChild(prevLi);
+
+      // Page Numbers
+      for (let i = 1; i <= totalPages; i++) {
+        const li = document.createElement('li');
+        if (i === currentPage) li.classList.add('active');
+        li.innerHTML = `<a href="javascript:void(0)" onclick="showPage(${i})">${i}</a>`;
+        paginationContainer.appendChild(li);
+      }
+
+      // Next Button
+      const nextLi = document.createElement('li');
+      nextLi.innerHTML = `<a href="javascript:void(0)" onclick="showPage(${currentPage + 1})"><i class="fa fa-arrow-right"></i></a>`;
+      if (currentPage === totalPages) nextLi.style.pointerEvents = 'none';
+      paginationContainer.appendChild(nextLi);
+    }
+
+    // Initialize Pagination
+    showPage(1); // Load page 1
+
+
+  </script>
+</body>
+
+</html>
